@@ -1,0 +1,6 @@
+[
+  {"id": 1, "title": "Каркассон", "category": "семейная", "amount": 4, "completed": true},
+  {"id": 2, "title": "Диксит", "category": "ассоциации", "amount": 6, "completed": false},
+  {"id": 3, "title": "Азул", "category": "семейная", "amount": 3, "completed": true},
+  {"id": 4, "title": "Кодовые имена", "category": "командная", "amount": 8, "completed": false}
+]
